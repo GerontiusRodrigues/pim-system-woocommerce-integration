@@ -1,0 +1,74 @@
+[
+    {
+        "id": "prd-61f93823",
+        "name": "Demo Hoodie",
+        "sku": "DEMO-001",
+        "category": "Apparel",
+        "price": 30.07,
+        "stock": 15,
+        "status": "Active",
+        "attributes": "Size: M, Colour: Black",
+        "description": "A comfortable black hoodie.",
+        "updated_at": "2026-11-30 13:40:16"
+    },
+    {
+        "id": "prd-1001",
+        "name": "Everyday Cotton T-Shirt",
+        "sku": "APP-TS-001",
+        "category": "Apparel",
+        "price": 19.99,
+        "stock": 48,
+        "status": "Active",
+        "attributes": "Size: S, M, L, XL | Colour: White, Black",
+        "description": "A comfortable cotton T-shirt for everyday wear.",
+        "updated_at": "2026-11-30 10:00:00"
+    },
+    {
+        "id": "prd-1002",
+        "name": "Canvas Everyday Backpack",
+        "sku": "BAG-024",
+        "category": "Accessories",
+        "price": 42.5,
+        "stock": 7,
+        "status": "Active",
+        "attributes": "Colour: Sand | Capacity: 18 L",
+        "description": "A lightweight canvas backpack with a simple everyday design.",
+        "updated_at": "2026-11-30 10:00:00"
+    },
+    {
+        "id": "prd-1003",
+        "name": "Classic Running Shoes",
+        "sku": "FTW-RUN-09",
+        "category": "Footwear",
+        "price": 64,
+        "stock": 0,
+        "status": "Draft",
+        "attributes": "Size: 7, 8, 9, 10 | Colour: Navy",
+        "description": "A versatile running shoe for daily training.",
+        "updated_at": "2026-11-30 10:00:00"
+    },
+    {
+        "id": "prd-1004",
+        "name": "Wireless Desk Lamp",
+        "sku": "HOM-LMP-14",
+        "category": "Home & Living",
+        "price": 35.75,
+        "stock": 21,
+        "status": "Active",
+        "attributes": "Colour: Graphite | Power: USB-C",
+        "description": "A compact rechargeable lamp for a study desk or bedside table.",
+        "updated_at": "2026-11-30 10:00:00"
+    },
+    {
+        "id": "prd-1005",
+        "name": "Stainless Steel Water Bottle",
+        "sku": "ACC-BTL-02",
+        "category": "Accessories",
+        "price": 24,
+        "stock": 13,
+        "status": "Active",
+        "attributes": "Capacity: 750 ml | Colour: Silver",
+        "description": "A reusable insulated bottle for daily use.",
+        "updated_at": "2026-11-30 10:00:00"
+    }
+]

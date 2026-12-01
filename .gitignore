@@ -1,0 +1,14 @@
+# WooCommerce API credentials
+/config/woocommerce.local.php
+/config/*.local.php
+
+# Environment secrets
+.env
+.env.*
+
+# Local development files
+.vscode/
+.DS_Store
+Thumbs.db
+# Unused local folder
+/hackathon_store/
