@@ -1,4 +1,4 @@
-# PIM Studio — WooCommerce PIM Integration
+# PIM System — WooCommerce PIM Integration
 
 This project now contains two workspaces:
 
